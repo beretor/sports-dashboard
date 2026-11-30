@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-11-29T15:59:48",
+  "generated_at": "2026-11-30T19:57:03",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
       "total_activities": 38,
-      "total_distance_km": 513.9,
-      "total_duration_min": 8447,
-      "total_elevation_m": 4160
+      "total_distance_km": 523.1,
+      "total_duration_min": 8905,
+      "total_elevation_m": 3902
     },
     "activities": [
+      {
+        "id": 21179343172,
+        "date": "2026-11-30",
+        "start_time": "2026-11-30 08:24",
+        "type": "Ride",
+        "name": "Sortie vélo le matin",
+        "description": "",
+        "distance_km": 18.62,
+        "duration_min": 634,
+        "moving_time": "58:26",
+        "elapsed_time": "10:33:42",
+        "pace": "19.1 km/h",
+        "avg_hr": 123,
+        "max_hr": 162,
+        "elevation_m": 94,
+        "calories": 425,
+        "avg_cadence": null,
+        "avg_watts": 121,
+        "suffer_score": 25,
+        "kudos": 0,
+        "strava_url": "https://www.strava.com/activities/21179343172"
+      },
       {
         "id": 21163635025,
         "date": "2026-11-29",
@@ -30,7 +52,7 @@
         "avg_cadence": 84,
         "avg_watts": 171,
         "suffer_score": 124,
-        "kudos": 3,
+        "kudos": 7,
         "strava_url": "https://www.strava.com/activities/21163635025"
       },
       {
@@ -824,38 +846,9 @@
         "suffer_score": 9,
         "kudos": 0,
         "strava_url": "https://www.strava.com/activities/20832415634"
-      },
-      {
-        "id": 20802874102,
-        "date": "2026-10-31",
-        "start_time": "2026-10-31 09:52",
-        "type": "Hike",
-        "name": "Chapelle de Guadalupe du Jaizkibel",
-        "description": "",
-        "distance_km": 9.38,
-        "duration_min": 176,
-        "moving_time": "2:38:22",
-        "elapsed_time": "2:55:42",
-        "pace": "16:53/km",
-        "avg_hr": 89,
-        "max_hr": 127,
-        "elevation_m": 352,
-        "calories": null,
-        "avg_cadence": 52,
-        "avg_watts": null,
-        "suffer_score": 20,
-        "kudos": 10,
-        "strava_url": "https://www.strava.com/activities/20802874102"
       }
     ],
     "weekly_stats": [
-      {
-        "week_start": "2026-10-26",
-        "distance_km": 9.4,
-        "duration_min": 176,
-        "elevation_m": 352,
-        "count": 1
-      },
       {
         "week_start": "2026-11-02",
         "distance_km": 225.3,
@@ -883,6 +876,13 @@
         "duration_min": 2678,
         "elevation_m": 1002,
         "count": 9
+      },
+      {
+        "week_start": "2026-11-30",
+        "distance_km": 18.6,
+        "duration_min": 634,
+        "elevation_m": 94,
+        "count": 1
       }
     ]
   },
