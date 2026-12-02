@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-11-30T19:57:03",
+  "generated_at": "2026-12-02T03:57:34",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
-      "total_activities": 38,
-      "total_distance_km": 523.1,
-      "total_duration_min": 8905,
-      "total_elevation_m": 3902
+      "total_activities": 40,
+      "total_distance_km": 545.5,
+      "total_duration_min": 9490,
+      "total_elevation_m": 4021
     },
     "activities": [
+      {
+        "id": 21190890047,
+        "date": "2026-12-01",
+        "start_time": "2026-12-01 08:20",
+        "type": "Ride",
+        "name": "Sortie vélo le matin",
+        "description": "",
+        "distance_km": 22.37,
+        "duration_min": 551,
+        "moving_time": "1:16:12",
+        "elapsed_time": "9:11:10",
+        "pace": "17.6 km/h",
+        "avg_hr": 121,
+        "max_hr": 152,
+        "elevation_m": 119,
+        "calories": 524,
+        "avg_cadence": null,
+        "avg_watts": 115,
+        "suffer_score": 31,
+        "kudos": 0,
+        "strava_url": "https://www.strava.com/activities/21190890047"
+      },
       {
         "id": 21179343172,
         "date": "2026-11-30",
@@ -32,6 +54,28 @@
         "suffer_score": 25,
         "kudos": 0,
         "strava_url": "https://www.strava.com/activities/21179343172"
+      },
+      {
+        "id": 21181744026,
+        "date": "2026-11-30",
+        "start_time": "2026-11-30 22:10",
+        "type": "Workout",
+        "name": "Entraînement de nuit",
+        "description": "",
+        "distance_km": 0.0,
+        "duration_min": 34,
+        "moving_time": "34:02",
+        "elapsed_time": "34:02",
+        "pace": "—",
+        "avg_hr": 91,
+        "max_hr": 129,
+        "elevation_m": 0,
+        "calories": null,
+        "avg_cadence": null,
+        "avg_watts": null,
+        "suffer_score": 4,
+        "kudos": 0,
+        "strava_url": "https://www.strava.com/activities/21181744026"
       },
       {
         "id": 21163635025,
@@ -879,10 +923,10 @@
       },
       {
         "week_start": "2026-11-30",
-        "distance_km": 18.6,
-        "duration_min": 634,
-        "elevation_m": 94,
-        "count": 1
+        "distance_km": 41.0,
+        "duration_min": 1219,
+        "elevation_m": 213,
+        "count": 3
       }
     ]
   },
