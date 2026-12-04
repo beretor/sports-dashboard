@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-12-03T08:40:36",
+  "generated_at": "2026-12-04T15:40:00",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
-      "total_activities": 38,
-      "total_distance_km": 543.2,
-      "total_duration_min": 9426,
-      "total_elevation_m": 3992
+      "total_activities": 37,
+      "total_distance_km": 516.8,
+      "total_duration_min": 9439,
+      "total_elevation_m": 3952
     },
     "activities": [
+      {
+        "id": 21217598807,
+        "date": "2026-12-03",
+        "start_time": "2026-12-03 08:22",
+        "type": "Ride",
+        "name": "Sortie vélo le matin",
+        "description": "",
+        "distance_km": 17.79,
+        "duration_min": 672,
+        "moving_time": "55:18",
+        "elapsed_time": "11:12:17",
+        "pace": "19.3 km/h",
+        "avg_hr": 121,
+        "max_hr": 170,
+        "elevation_m": 77,
+        "calories": 385,
+        "avg_cadence": null,
+        "avg_watts": 116,
+        "suffer_score": 25,
+        "kudos": 0,
+        "strava_url": "https://www.strava.com/activities/21217598807"
+      },
       {
         "id": 21204910136,
         "date": "2026-12-02",
@@ -52,7 +74,7 @@
         "avg_cadence": 92,
         "avg_watts": 162,
         "suffer_score": 54,
-        "kudos": 1,
+        "kudos": 3,
         "strava_url": "https://www.strava.com/activities/21207226454"
       },
       {
@@ -782,28 +804,6 @@
         "strava_url": "https://www.strava.com/activities/20872905932"
       },
       {
-        "id": 20859614139,
-        "date": "2026-11-04",
-        "start_time": "2026-11-04 08:48",
-        "type": "Ride",
-        "name": "Sortie vélo le matin",
-        "description": "",
-        "distance_km": 14.1,
-        "duration_min": 602,
-        "moving_time": "45:53",
-        "elapsed_time": "10:02:25",
-        "pace": "18.4 km/h",
-        "avg_hr": 118,
-        "max_hr": 153,
-        "elevation_m": 75,
-        "calories": 328,
-        "avg_cadence": null,
-        "avg_watts": 119,
-        "suffer_score": 18,
-        "kudos": 0,
-        "strava_url": "https://www.strava.com/activities/20859614139"
-      },
-      {
         "id": 20861618658,
         "date": "2026-11-04",
         "start_time": "2026-11-04 21:07",
@@ -824,37 +824,15 @@
         "suffer_score": 2,
         "kudos": 4,
         "strava_url": "https://www.strava.com/activities/20861618658"
-      },
-      {
-        "id": 20848211155,
-        "date": "2026-11-03",
-        "start_time": "2026-11-03 20:56",
-        "type": "VirtualRide",
-        "name": "MyWhoosh - Low Cadence Power #1",
-        "description": "",
-        "distance_km": 30.07,
-        "duration_min": 57,
-        "moving_time": "56:57",
-        "elapsed_time": "56:57",
-        "pace": "31.7 km/h",
-        "avg_hr": 134,
-        "max_hr": 152,
-        "elevation_m": 42,
-        "calories": 589,
-        "avg_cadence": 73,
-        "avg_watts": 172,
-        "suffer_score": 47,
-        "kudos": 3,
-        "strava_url": "https://www.strava.com/activities/20848211155"
       }
     ],
     "weekly_stats": [
       {
         "week_start": "2026-11-02",
-        "distance_km": 179.9,
-        "duration_min": 1064,
-        "elevation_m": 1478,
-        "count": 8
+        "distance_km": 135.8,
+        "duration_min": 405,
+        "elevation_m": 1361,
+        "count": 6
       },
       {
         "week_start": "2026-11-09",
@@ -879,10 +857,10 @@
       },
       {
         "week_start": "2026-11-30",
-        "distance_km": 84.1,
-        "duration_min": 1885,
-        "elevation_m": 373,
-        "count": 5
+        "distance_km": 101.9,
+        "duration_min": 2557,
+        "elevation_m": 450,
+        "count": 6
       }
     ]
   },
