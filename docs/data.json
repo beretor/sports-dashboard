@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-12-04T15:40:00",
+  "generated_at": "2026-12-05T16:05:37",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
-      "total_activities": 37,
-      "total_distance_km": 516.8,
-      "total_duration_min": 9439,
-      "total_elevation_m": 3952
+      "total_activities": 35,
+      "total_distance_km": 528.5,
+      "total_duration_min": 9399,
+      "total_elevation_m": 4120
     },
     "activities": [
+      {
+        "id": 21235735134,
+        "date": "2026-12-05",
+        "start_time": "2026-12-05 11:14",
+        "type": "VirtualRide",
+        "name": "MyWhoosh - Base Miles #2",
+        "description": "",
+        "distance_km": 22.01,
+        "duration_min": 45,
+        "moving_time": "44:59",
+        "elapsed_time": "44:59",
+        "pace": "29.4 km/h",
+        "avg_hr": 144,
+        "max_hr": 168,
+        "elevation_m": 220,
+        "calories": 454,
+        "avg_cadence": 91,
+        "avg_watts": 168,
+        "suffer_score": 62,
+        "kudos": 2,
+        "strava_url": "https://www.strava.com/activities/21235735134"
+      },
       {
         "id": 21217598807,
         "date": "2026-12-03",
@@ -738,50 +760,6 @@
         "strava_url": "https://www.strava.com/activities/20885519889"
       },
       {
-        "id": 20866342062,
-        "date": "2026-11-05",
-        "start_time": "2026-11-05 08:16",
-        "type": "Ride",
-        "name": "Sortie vélo le matin",
-        "description": "",
-        "distance_km": 8.86,
-        "duration_min": 29,
-        "moving_time": "26:25",
-        "elapsed_time": "28:59",
-        "pace": "20.1 km/h",
-        "avg_hr": 129,
-        "max_hr": 168,
-        "elevation_m": 52,
-        "calories": 202,
-        "avg_cadence": null,
-        "avg_watts": 128,
-        "suffer_score": 18,
-        "kudos": 0,
-        "strava_url": "https://www.strava.com/activities/20866342062"
-      },
-      {
-        "id": 20869078014,
-        "date": "2026-11-05",
-        "start_time": "2026-11-05 12:48",
-        "type": "Swim",
-        "name": "Natation le midi",
-        "description": "",
-        "distance_km": 1.5,
-        "duration_min": 35,
-        "moving_time": "30:33",
-        "elapsed_time": "35:07",
-        "pace": "2.9 km/h",
-        "avg_hr": 121,
-        "max_hr": 136,
-        "elevation_m": 0,
-        "calories": null,
-        "avg_cadence": 24,
-        "avg_watts": null,
-        "suffer_score": 20,
-        "kudos": 6,
-        "strava_url": "https://www.strava.com/activities/20869078014"
-      },
-      {
         "id": 20872905932,
         "date": "2026-11-05",
         "start_time": "2026-11-05 18:27",
@@ -802,37 +780,15 @@
         "suffer_score": 7,
         "kudos": 0,
         "strava_url": "https://www.strava.com/activities/20872905932"
-      },
-      {
-        "id": 20861618658,
-        "date": "2026-11-04",
-        "start_time": "2026-11-04 21:07",
-        "type": "Workout",
-        "name": "Entraînement de nuit",
-        "description": "",
-        "distance_km": 0.0,
-        "duration_min": 21,
-        "moving_time": "20:57",
-        "elapsed_time": "20:57",
-        "pace": "—",
-        "avg_hr": 84,
-        "max_hr": 118,
-        "elevation_m": 0,
-        "calories": null,
-        "avg_cadence": null,
-        "avg_watts": null,
-        "suffer_score": 2,
-        "kudos": 4,
-        "strava_url": "https://www.strava.com/activities/20861618658"
       }
     ],
     "weekly_stats": [
       {
         "week_start": "2026-11-02",
-        "distance_km": 135.8,
-        "duration_min": 405,
-        "elevation_m": 1361,
-        "count": 6
+        "distance_km": 125.4,
+        "duration_min": 320,
+        "elevation_m": 1309,
+        "count": 3
       },
       {
         "week_start": "2026-11-09",
@@ -857,10 +813,10 @@
       },
       {
         "week_start": "2026-11-30",
-        "distance_km": 101.9,
-        "duration_min": 2557,
-        "elevation_m": 450,
-        "count": 6
+        "distance_km": 123.9,
+        "duration_min": 2602,
+        "elevation_m": 670,
+        "count": 7
       }
     ]
   },
