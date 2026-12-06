@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-12-05T16:05:37",
+  "generated_at": "2026-12-06T16:08:37",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
       "total_activities": 35,
-      "total_distance_km": 528.5,
-      "total_duration_min": 9399,
-      "total_elevation_m": 4120
+      "total_distance_km": 592.4,
+      "total_duration_min": 9542,
+      "total_elevation_m": 4852
     },
     "activities": [
+      {
+        "id": 21247924646,
+        "date": "2026-12-06",
+        "start_time": "2026-12-06 09:07",
+        "type": "Ride",
+        "name": "Sortie vélo le matin",
+        "description": "",
+        "distance_km": 73.37,
+        "duration_min": 170,
+        "moving_time": "2:50:25",
+        "elapsed_time": "2:50:25",
+        "pace": "25.8 km/h",
+        "avg_hr": 141,
+        "max_hr": 176,
+        "elevation_m": 758,
+        "calories": 1770,
+        "avg_cadence": 81,
+        "avg_watts": 173,
+        "suffer_score": 207,
+        "kudos": 9,
+        "strava_url": "https://www.strava.com/activities/21247924646"
+      },
       {
         "id": 21235735134,
         "date": "2026-12-05",
@@ -30,7 +52,7 @@
         "avg_cadence": 91,
         "avg_watts": 168,
         "suffer_score": 62,
-        "kudos": 2,
+        "kudos": 3,
         "strava_url": "https://www.strava.com/activities/21235735134"
       },
       {
@@ -758,37 +780,15 @@
         "suffer_score": 57,
         "kudos": 12,
         "strava_url": "https://www.strava.com/activities/20885519889"
-      },
-      {
-        "id": 20872905932,
-        "date": "2026-11-05",
-        "start_time": "2026-11-05 18:27",
-        "type": "Ride",
-        "name": "Sortie vélo en soirée",
-        "description": "",
-        "distance_km": 9.42,
-        "duration_min": 27,
-        "moving_time": "26:54",
-        "elapsed_time": "27:11",
-        "pace": "21.0 km/h",
-        "avg_hr": 114,
-        "max_hr": 161,
-        "elevation_m": 26,
-        "calories": 194,
-        "avg_cadence": null,
-        "avg_watts": 121,
-        "suffer_score": 7,
-        "kudos": 0,
-        "strava_url": "https://www.strava.com/activities/20872905932"
       }
     ],
     "weekly_stats": [
       {
         "week_start": "2026-11-02",
-        "distance_km": 125.4,
-        "duration_min": 320,
-        "elevation_m": 1309,
-        "count": 3
+        "distance_km": 116.0,
+        "duration_min": 293,
+        "elevation_m": 1283,
+        "count": 2
       },
       {
         "week_start": "2026-11-09",
@@ -813,10 +813,10 @@
       },
       {
         "week_start": "2026-11-30",
-        "distance_km": 123.9,
-        "duration_min": 2602,
-        "elevation_m": 670,
-        "count": 7
+        "distance_km": 197.3,
+        "duration_min": 2772,
+        "elevation_m": 1428,
+        "count": 8
       }
     ]
   },
