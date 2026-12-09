@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-12-08T19:18:23",
+  "generated_at": "2026-12-09T22:03:23",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
-      "total_activities": 36,
-      "total_distance_km": 513.1,
-      "total_duration_min": 10466,
-      "total_elevation_m": 3718
+      "total_activities": 35,
+      "total_distance_km": 527.6,
+      "total_duration_min": 9875,
+      "total_elevation_m": 3713
     },
     "activities": [
+      {
+        "id": 21290866054,
+        "date": "2026-12-09",
+        "start_time": "2026-12-09 22:02",
+        "type": "VirtualRide",
+        "name": "MyWhoosh - Endurance #6",
+        "description": "",
+        "distance_km": 32.35,
+        "duration_min": 60,
+        "moving_time": "1:00:11",
+        "elapsed_time": "1:00:11",
+        "pace": "32.3 km/h",
+        "avg_hr": 144,
+        "max_hr": 174,
+        "elevation_m": 83,
+        "calories": 648,
+        "avg_cadence": 87,
+        "avg_watts": 180,
+        "suffer_score": 86,
+        "kudos": 0,
+        "strava_url": "https://www.strava.com/activities/21290866054"
+      },
       {
         "id": 21275376241,
         "date": "2026-12-08",
@@ -74,7 +96,7 @@
         "avg_cadence": null,
         "avg_watts": null,
         "suffer_score": 3,
-        "kudos": 3,
+        "kudos": 4,
         "strava_url": "https://www.strava.com/activities/21265747759"
       },
       {
@@ -758,59 +780,15 @@
         "suffer_score": 14,
         "kudos": 0,
         "strava_url": "https://www.strava.com/activities/20935389450"
-      },
-      {
-        "id": 20923037346,
-        "date": "2026-11-09",
-        "start_time": "2026-11-09 08:21",
-        "type": "Ride",
-        "name": "Sortie vélo le matin",
-        "description": "",
-        "distance_km": 17.77,
-        "duration_min": 632,
-        "moving_time": "59:16",
-        "elapsed_time": "10:32:28",
-        "pace": "18.0 km/h",
-        "avg_hr": 126,
-        "max_hr": 169,
-        "elevation_m": 88,
-        "calories": 393,
-        "avg_cadence": null,
-        "avg_watts": 111,
-        "suffer_score": 37,
-        "kudos": 0,
-        "strava_url": "https://www.strava.com/activities/20923037346"
-      },
-      {
-        "id": 20924499059,
-        "date": "2026-11-09",
-        "start_time": "2026-11-09 20:33",
-        "type": "Workout",
-        "name": "Entraînement en soirée",
-        "description": "",
-        "distance_km": 0.0,
-        "duration_min": 18,
-        "moving_time": "18:02",
-        "elapsed_time": "18:02",
-        "pace": "—",
-        "avg_hr": 82,
-        "max_hr": 119,
-        "elevation_m": 0,
-        "calories": null,
-        "avg_cadence": null,
-        "avg_watts": null,
-        "suffer_score": 2,
-        "kudos": 3,
-        "strava_url": "https://www.strava.com/activities/20924499059"
       }
     ],
     "weekly_stats": [
       {
         "week_start": "2026-11-09",
-        "distance_km": 78.8,
-        "duration_min": 1915,
-        "elevation_m": 696,
-        "count": 8
+        "distance_km": 61.1,
+        "duration_min": 1265,
+        "elevation_m": 608,
+        "count": 6
       },
       {
         "week_start": "2026-11-16",
@@ -835,10 +813,10 @@
       },
       {
         "week_start": "2026-12-07",
-        "distance_km": 36.6,
-        "duration_min": 1216,
-        "elevation_m": 149,
-        "count": 3
+        "distance_km": 69.0,
+        "duration_min": 1276,
+        "elevation_m": 232,
+        "count": 4
       }
     ]
   },
