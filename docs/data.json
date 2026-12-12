@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:44:38",
+  "generated_at": "2026-12-12T00:09:19",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
@@ -30,7 +30,7 @@
         "avg_cadence": 84,
         "avg_watts": 255,
         "suffer_score": 19,
-        "kudos": 3,
+        "kudos": 5,
         "strava_url": "https://www.strava.com/activities/21300954397"
       },
       {
