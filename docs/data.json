@@ -1,16 +1,60 @@
 {
-  "generated_at": "2026-12-13T22:35:27",
+  "generated_at": "2026-12-15T03:11:46",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
-      "total_activities": 33,
-      "total_distance_km": 522.3,
-      "total_duration_min": 8823,
-      "total_elevation_m": 3483
+      "total_activities": 35,
+      "total_distance_km": 540.6,
+      "total_duration_min": 9494,
+      "total_elevation_m": 3547
     },
     "activities": [
+      {
+        "id": 21345342560,
+        "date": "2026-12-14",
+        "start_time": "2026-12-14 08:28",
+        "type": "Ride",
+        "name": "Sortie vélo le matin",
+        "description": "",
+        "distance_km": 18.26,
+        "duration_min": 647,
+        "moving_time": "55:55",
+        "elapsed_time": "10:47:06",
+        "pace": "19.6 km/h",
+        "avg_hr": 124,
+        "max_hr": 177,
+        "elevation_m": 64,
+        "calories": 390,
+        "avg_cadence": null,
+        "avg_watts": 116,
+        "suffer_score": 32,
+        "kudos": 0,
+        "strava_url": "https://www.strava.com/activities/21345342560"
+      },
+      {
+        "id": 21346733129,
+        "date": "2026-12-14",
+        "start_time": "2026-12-14 21:41",
+        "type": "Workout",
+        "name": "Entraînement de nuit",
+        "description": "",
+        "distance_km": 0.0,
+        "duration_min": 24,
+        "moving_time": "23:49",
+        "elapsed_time": "23:49",
+        "pace": "—",
+        "avg_hr": 94,
+        "max_hr": 136,
+        "elevation_m": 0,
+        "calories": null,
+        "avg_cadence": null,
+        "avg_watts": null,
+        "suffer_score": 3,
+        "kudos": 1,
+        "strava_url": "https://www.strava.com/activities/21346733129"
+      },
       {
         "id": 21330692084,
         "date": "2026-12-13",
@@ -30,7 +74,7 @@
         "avg_cadence": null,
         "avg_watts": 92,
         "suffer_score": 25,
-        "kudos": 10,
+        "kudos": 11,
         "strava_url": "https://www.strava.com/activities/21330692084"
       },
       {
@@ -773,6 +817,13 @@
         "duration_min": 1472,
         "elevation_m": 610,
         "count": 7
+      },
+      {
+        "week_start": "2026-12-14",
+        "distance_km": 18.3,
+        "duration_min": 671,
+        "elevation_m": 64,
+        "count": 2
       }
     ]
   },
