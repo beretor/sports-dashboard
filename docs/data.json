@@ -1,16 +1,60 @@
 {
-  "generated_at": "2026-12-15T03:11:46",
+  "generated_at": "2026-12-16T02:47:51",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
-      "total_activities": 35,
-      "total_distance_km": 540.6,
-      "total_duration_min": 9494,
-      "total_elevation_m": 3547
+      "total_activities": 36,
+      "total_distance_km": 563.2,
+      "total_duration_min": 9988,
+      "total_elevation_m": 3629
     },
     "activities": [
+      {
+        "id": 21350773817,
+        "date": "2026-12-15",
+        "start_time": "2026-12-15 08:21",
+        "type": "Ride",
+        "name": "Sortie vélo le matin",
+        "description": "",
+        "distance_km": 9.23,
+        "duration_min": 30,
+        "moving_time": "29:15",
+        "elapsed_time": "30:24",
+        "pace": "18.9 km/h",
+        "avg_hr": 134,
+        "max_hr": 172,
+        "elevation_m": 53,
+        "calories": 214,
+        "avg_cadence": null,
+        "avg_watts": 122,
+        "suffer_score": 25,
+        "kudos": 0,
+        "strava_url": "https://www.strava.com/activities/21350773817"
+      },
+      {
+        "id": 21358501968,
+        "date": "2026-12-15",
+        "start_time": "2026-12-15 13:14",
+        "type": "Ride",
+        "name": "Sortie vélo dans l'après-midi",
+        "description": "",
+        "distance_km": 13.41,
+        "duration_min": 479,
+        "moving_time": "39:09",
+        "elapsed_time": "7:59:26",
+        "pace": "20.6 km/h",
+        "avg_hr": 129,
+        "max_hr": 175,
+        "elevation_m": 29,
+        "calories": 277,
+        "avg_cadence": null,
+        "avg_watts": 118,
+        "suffer_score": 40,
+        "kudos": 0,
+        "strava_url": "https://www.strava.com/activities/21358501968"
+      },
       {
         "id": 21345342560,
         "date": "2026-12-14",
@@ -52,7 +96,7 @@
         "avg_cadence": null,
         "avg_watts": null,
         "suffer_score": 3,
-        "kudos": 1,
+        "kudos": 3,
         "strava_url": "https://www.strava.com/activities/21346733129"
       },
       {
@@ -758,38 +802,9 @@
         "suffer_score": 17,
         "kudos": 0,
         "strava_url": "https://www.strava.com/activities/21011428357"
-      },
-      {
-        "id": 21002587289,
-        "date": "2026-11-15",
-        "start_time": "2026-11-15 22:07",
-        "type": "Workout",
-        "name": "Entraînement de nuit",
-        "description": "",
-        "distance_km": 0.0,
-        "duration_min": 16,
-        "moving_time": "16:16",
-        "elapsed_time": "16:16",
-        "pace": "—",
-        "avg_hr": 92,
-        "max_hr": 122,
-        "elevation_m": 0,
-        "calories": null,
-        "avg_cadence": null,
-        "avg_watts": null,
-        "suffer_score": 2,
-        "kudos": 2,
-        "strava_url": "https://www.strava.com/activities/21002587289"
       }
     ],
     "weekly_stats": [
-      {
-        "week_start": "2026-11-09",
-        "distance_km": 0.0,
-        "duration_min": 16,
-        "elevation_m": 0,
-        "count": 1
-      },
       {
         "week_start": "2026-11-16",
         "distance_km": 81.8,
@@ -820,10 +835,10 @@
       },
       {
         "week_start": "2026-12-14",
-        "distance_km": 18.3,
-        "duration_min": 671,
-        "elevation_m": 64,
-        "count": 2
+        "distance_km": 40.9,
+        "duration_min": 1180,
+        "elevation_m": 146,
+        "count": 4
       }
     ]
   },
