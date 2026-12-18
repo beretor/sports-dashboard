@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T13:58:13",
+  "generated_at": "2026-12-18T13:38:52",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
-      "total_activities": 37,
-      "total_distance_km": 554.9,
-      "total_duration_min": 9986,
-      "total_elevation_m": 3609
+      "total_activities": 36,
+      "total_distance_km": 552.6,
+      "total_duration_min": 10074,
+      "total_elevation_m": 3573
     },
     "activities": [
       {
@@ -52,8 +52,30 @@
         "avg_cadence": 23,
         "avg_watts": null,
         "suffer_score": 41,
-        "kudos": 0,
+        "kudos": 6,
         "strava_url": "https://www.strava.com/activities/21376609473"
+      },
+      {
+        "id": 21380188342,
+        "date": "2026-12-17",
+        "start_time": "2026-12-17 13:33",
+        "type": "Ride",
+        "name": "Sortie vélo dans l'après-midi",
+        "description": "",
+        "distance_km": 9.8,
+        "duration_min": 352,
+        "moving_time": "29:54",
+        "elapsed_time": "5:51:50",
+        "pace": "19.7 km/h",
+        "avg_hr": 142,
+        "max_hr": 193,
+        "elevation_m": 33,
+        "calories": 204,
+        "avg_cadence": null,
+        "avg_watts": 114,
+        "suffer_score": 39,
+        "kudos": 0,
+        "strava_url": "https://www.strava.com/activities/21380188342"
       },
       {
         "id": 21372169896,
@@ -760,50 +782,6 @@
         "strava_url": "https://www.strava.com/activities/21046063195"
       },
       {
-        "id": 21032966045,
-        "date": "2026-11-18",
-        "start_time": "2026-11-18 08:50",
-        "type": "Ride",
-        "name": "Sortie vélo le matin",
-        "description": "",
-        "distance_km": 10.03,
-        "duration_min": 216,
-        "moving_time": "32:27",
-        "elapsed_time": "3:36:09",
-        "pace": "18.5 km/h",
-        "avg_hr": 119,
-        "max_hr": 158,
-        "elevation_m": 69,
-        "calories": 244,
-        "avg_cadence": null,
-        "avg_watts": 126,
-        "suffer_score": 13,
-        "kudos": 0,
-        "strava_url": "https://www.strava.com/activities/21032966045"
-      },
-      {
-        "id": 21033710161,
-        "date": "2026-11-18",
-        "start_time": "2026-11-18 12:38",
-        "type": "Swim",
-        "name": "Natation le midi",
-        "description": "",
-        "distance_km": 2.0,
-        "duration_min": 47,
-        "moving_time": "42:01",
-        "elapsed_time": "47:20",
-        "pace": "2.9 km/h",
-        "avg_hr": 117,
-        "max_hr": 139,
-        "elevation_m": 0,
-        "calories": null,
-        "avg_cadence": 23,
-        "avg_watts": null,
-        "suffer_score": 18,
-        "kudos": 5,
-        "strava_url": "https://www.strava.com/activities/21033710161"
-      },
-      {
         "id": 21037167363,
         "date": "2026-11-18",
         "start_time": "2026-11-18 18:11",
@@ -829,10 +807,10 @@
     "weekly_stats": [
       {
         "week_start": "2026-11-16",
-        "distance_km": 44.2,
-        "duration_min": 620,
-        "elevation_m": 274,
-        "count": 6
+        "distance_km": 32.2,
+        "duration_min": 357,
+        "elevation_m": 205,
+        "count": 4
       },
       {
         "week_start": "2026-11-23",
@@ -857,10 +835,10 @@
       },
       {
         "week_start": "2026-12-14",
-        "distance_km": 70.1,
-        "duration_min": 2440,
-        "elevation_m": 295,
-        "count": 7
+        "distance_km": 79.9,
+        "duration_min": 2792,
+        "elevation_m": 328,
+        "count": 8
       }
     ]
   },
