@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-19T12:56:25",
+  "generated_at": "2026-12-20T13:02:07",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
       "total_activities": 36,
-      "total_distance_km": 553.2,
-      "total_duration_min": 9833,
-      "total_elevation_m": 3619
+      "total_distance_km": 586.6,
+      "total_duration_min": 9878,
+      "total_elevation_m": 3718
     },
     "activities": [
       {
-        "id": 21395332134,
-        "date": "2026-12-19",
-        "start_time": "2026-12-19 08:27",
-        "type": "Ride",
-        "name": "Sortie vélo le matin",
+        "id": 21408282322,
+        "date": "2026-12-20",
+        "start_time": "2026-12-20 11:16",
+        "type": "VirtualRide",
+        "name": "MyWhoosh - Season Base #1",
         "description": "",
-        "distance_km": 0.0,
-        "duration_min": 15,
-        "moving_time": "15:27",
-        "elapsed_time": "15:27",
-        "pace": "—",
-        "avg_hr": 89,
-        "max_hr": 118,
-        "elevation_m": 0,
-        "calories": null,
-        "avg_cadence": null,
-        "avg_watts": null,
-        "suffer_score": 2,
-        "kudos": 3,
-        "strava_url": "https://www.strava.com/activities/21395332134"
+        "distance_km": 33.5,
+        "duration_min": 61,
+        "moving_time": "1:00:32",
+        "elapsed_time": "1:00:32",
+        "pace": "33.2 km/h",
+        "avg_hr": 161,
+        "max_hr": 181,
+        "elevation_m": 99,
+        "calories": 710,
+        "avg_cadence": 90,
+        "avg_watts": 196,
+        "suffer_score": 168,
+        "kudos": 5,
+        "strava_url": "https://www.strava.com/activities/21408282322"
       },
       {
         "id": 21396422634,
@@ -52,7 +52,7 @@
         "avg_cadence": 90,
         "avg_watts": 186,
         "suffer_score": 135,
-        "kudos": 3,
+        "kudos": 5,
         "strava_url": "https://www.strava.com/activities/21396422634"
       },
       {
@@ -835,9 +835,9 @@
       },
       {
         "week_start": "2026-12-14",
-        "distance_km": 110.9,
-        "duration_min": 2867,
-        "elevation_m": 507,
+        "distance_km": 144.4,
+        "duration_min": 2913,
+        "elevation_m": 606,
         "count": 10
       }
     ]
