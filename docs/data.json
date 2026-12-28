@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-12-27T14:14:09",
+  "generated_at": "2026-12-28T17:29:24",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
-      "total_activities": 35,
-      "total_distance_km": 708.8,
-      "total_duration_min": 9402,
-      "total_elevation_m": 4907
+      "total_activities": 36,
+      "total_distance_km": 739.7,
+      "total_duration_min": 9821,
+      "total_elevation_m": 5118
     },
     "activities": [
+      {
+        "id": 21498311945,
+        "date": "2026-12-28",
+        "start_time": "2026-12-28 09:17",
+        "type": "AlpineSki",
+        "name": "Ski alpin le matin",
+        "description": "",
+        "distance_km": 30.96,
+        "duration_min": 419,
+        "moving_time": "2:36:37",
+        "elapsed_time": "6:58:38",
+        "pace": "11.9 km/h",
+        "avg_hr": 96,
+        "max_hr": 142,
+        "elevation_m": 211,
+        "calories": null,
+        "avg_cadence": null,
+        "avg_watts": null,
+        "suffer_score": 23,
+        "kudos": 7,
+        "strava_url": "https://www.strava.com/activities/21498311945"
+      },
       {
         "id": 21472271930,
         "date": "2026-12-26",
@@ -30,7 +52,7 @@
         "avg_cadence": 77,
         "avg_watts": 162,
         "suffer_score": 330,
-        "kudos": 13,
+        "kudos": 16,
         "strava_url": "https://www.strava.com/activities/21472271930"
       },
       {
@@ -817,6 +839,13 @@
         "duration_min": 2184,
         "elevation_m": 1807,
         "count": 9
+      },
+      {
+        "week_start": "2026-12-28",
+        "distance_km": 31.0,
+        "duration_min": 419,
+        "elevation_m": 211,
+        "count": 1
       }
     ]
   },
