@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-12-28T17:29:24",
+  "generated_at": "2026-12-29T15:36:38",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
       "total_activities": 36,
-      "total_distance_km": 739.7,
-      "total_duration_min": 9821,
-      "total_elevation_m": 5118
+      "total_distance_km": 748.8,
+      "total_duration_min": 10171,
+      "total_elevation_m": 4843
     },
     "activities": [
+      {
+        "id": 21510595631,
+        "date": "2026-12-29",
+        "start_time": "2026-12-29 09:11",
+        "type": "AlpineSki",
+        "name": "Ski alpin le matin",
+        "description": "",
+        "distance_km": 34.18,
+        "duration_min": 410,
+        "moving_time": "2:38:33",
+        "elapsed_time": "6:50:15",
+        "pace": "12.9 km/h",
+        "avg_hr": 88,
+        "max_hr": 175,
+        "elevation_m": 180,
+        "calories": null,
+        "avg_cadence": null,
+        "avg_watts": null,
+        "suffer_score": 20,
+        "kudos": 1,
+        "strava_url": "https://www.strava.com/activities/21510595631"
+      },
       {
         "id": 21498311945,
         "date": "2026-12-28",
@@ -30,7 +52,7 @@
         "avg_cadence": null,
         "avg_watts": null,
         "suffer_score": 23,
-        "kudos": 7,
+        "kudos": 13,
         "strava_url": "https://www.strava.com/activities/21498311945"
       },
       {
@@ -780,38 +802,9 @@
         "suffer_score": 4,
         "kudos": 0,
         "strava_url": "https://www.strava.com/activities/21181744026"
-      },
-      {
-        "id": 21163635025,
-        "date": "2026-11-29",
-        "start_time": "2026-11-29 10:37",
-        "type": "VirtualRide",
-        "name": "MyWhoosh - 90 Minute Endurance",
-        "description": "",
-        "distance_km": 25.12,
-        "duration_min": 60,
-        "moving_time": "1:00:08",
-        "elapsed_time": "1:00:08",
-        "pace": "25.1 km/h",
-        "avg_hr": 153,
-        "max_hr": 169,
-        "elevation_m": 456,
-        "calories": 617,
-        "avg_cadence": 84,
-        "avg_watts": 171,
-        "suffer_score": 124,
-        "kudos": 7,
-        "strava_url": "https://www.strava.com/activities/21163635025"
       }
     ],
     "weekly_stats": [
-      {
-        "week_start": "2026-11-23",
-        "distance_km": 25.1,
-        "duration_min": 60,
-        "elevation_m": 456,
-        "count": 1
-      },
       {
         "week_start": "2026-11-30",
         "distance_km": 197.3,
@@ -842,10 +835,10 @@
       },
       {
         "week_start": "2026-12-28",
-        "distance_km": 31.0,
-        "duration_min": 419,
-        "elevation_m": 211,
-        "count": 1
+        "distance_km": 65.1,
+        "duration_min": 829,
+        "elevation_m": 391,
+        "count": 2
       }
     ]
   },
