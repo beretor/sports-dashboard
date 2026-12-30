@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T15:36:38",
+  "generated_at": "2026-12-30T14:52:46",
   "strava": {
     "athlete": "Pierre",
     "period_days": 30,
     "summary_ai": "",
     "stats": {
-      "total_activities": 36,
-      "total_distance_km": 748.8,
-      "total_duration_min": 10171,
-      "total_elevation_m": 4843
+      "total_activities": 35,
+      "total_distance_km": 730.2,
+      "total_duration_min": 9537,
+      "total_elevation_m": 4749
     },
     "activities": [
       {
@@ -30,7 +30,7 @@
         "avg_cadence": null,
         "avg_watts": null,
         "suffer_score": 20,
-        "kudos": 1,
+        "kudos": 8,
         "strava_url": "https://www.strava.com/activities/21510595631"
       },
       {
@@ -760,28 +760,6 @@
         "strava_url": "https://www.strava.com/activities/21190890047"
       },
       {
-        "id": 21179343172,
-        "date": "2026-11-30",
-        "start_time": "2026-11-30 08:24",
-        "type": "Ride",
-        "name": "Sortie vélo le matin",
-        "description": "",
-        "distance_km": 18.62,
-        "duration_min": 634,
-        "moving_time": "58:26",
-        "elapsed_time": "10:33:42",
-        "pace": "19.1 km/h",
-        "avg_hr": 123,
-        "max_hr": 162,
-        "elevation_m": 94,
-        "calories": 425,
-        "avg_cadence": null,
-        "avg_watts": 121,
-        "suffer_score": 25,
-        "kudos": 0,
-        "strava_url": "https://www.strava.com/activities/21179343172"
-      },
-      {
         "id": 21181744026,
         "date": "2026-11-30",
         "start_time": "2026-11-30 22:10",
@@ -807,10 +785,10 @@
     "weekly_stats": [
       {
         "week_start": "2026-11-30",
-        "distance_km": 197.3,
-        "duration_min": 2772,
-        "elevation_m": 1428,
-        "count": 8
+        "distance_km": 178.7,
+        "duration_min": 2138,
+        "elevation_m": 1334,
+        "count": 7
       },
       {
         "week_start": "2026-12-07",
